@@ -9,19 +9,19 @@ Dokumen ini disusun sebagai landasan bagi calon partner (**Tim Desainer + Develo
 Menggabungkan arah editorial independen dari brief Circle P dengan pendekatan visual yang terinspirasi dari **Breaver Studios Shop** (`shop.breaverstudios.com`) — menghasilkan karakter yang **tegas, kontemporer, *art-driven*, dan memancarkan akar *Penahitam* (tinta hitam)**.
 
 ### A. Konsep Dasar & Metafora Visual
-- **Matte Ink Canvas × Warm Paper Pills:** Menggunakan kanvas utama bernuansa arang/tinta hangat gelap (`#141210`) yang selaras secara filosofis dengan akar **Penahitam**, dipadukan dengan permukaan *cream paper* hangat (`#FFF3D6`) dan aksen merah api tajam (`#EA3B2A`).
-- **Floating Pill Navigation:** Header berbentuk *pill* mengambang berwarna *cream* hangat (`border-radius: 80px`) menampilkan logo resmi **Circle P** (gotik P & tengkorak ular dalam lingkaran), terpisah dari tepi layar—langsung memberi identitas butik independen tanpa terlihat seperti template korporat atau toko standar.
+- **Matte Ink Canvas × Clean White Pills:** Menggunakan kanvas utama bernuansa arang gelap (`#141210`) yang selaras secara filosofis dengan akar **Penahitam**, dipadukan dengan permukaan putih bersih (`#FFFFFF`) dan aksen merah api tajam (`#EA3B2A`).
+- **Floating Pill Navigation:** Header berbentuk *pill* mengambang berwarna putih bersih (`border-radius: 80px`) menampilkan logo resmi **Circle P** (gotik P & tengkorak ular dalam lingkaran), terpisah dari tepi layar—langsung memberi identitas butik independen tanpa terlihat seperti template korporat atau toko standar.
 - **Borderless 3:4 Visual Cards & Typographic Contrast:** Karya, sampul zine, dan foto produk tampil bersih dengan sudut membulat lembut (`14px`) dan metadata satu baris yang rapi (*judul di kiri, harga/status di kanan*), ditopang tipografi display geometris tebal (`Georama 800` uppercase) + tulisan tangan *zine script* (`Caveat`) yang hemat.
-- **Signature Red Flames Bleed Footer:** Bagian bawah halaman ditutup dengan ilustrasi SVG **lidah api merah bertingkat** (*crimson back layer*, *vivid red main flames*, dan *hot ember core*) yang membingkai medali logo resmi **Circle P** dan menyatu mulus (*bleed*) ke dalam footer penuh berwarna merah api (`#D6241C`) bertinta *cream* (`#FFF3D6`).
+- **Signature Risograph Flames Bleed Footer:** Bagian bawah halaman ditutup dengan ilustrasi SVG **lidah api merah-jingga bergaya *risograph/screenprint*** bertekstur grit yang tersebar merata membingkai medali logo resmi **Circle P** dan menyatu mulus (*bleed*) ke dalam footer penuh berwarna merah api (`#D6241C`) bertinta putih bersih (`#FFFFFF`).
 
 ### B. Sistem Desain & Visual Tokens
 
 | Elemen | Spesifikasi | Rasional Desain |
 | :--- | :--- | :--- |
-| **Canvas Utama (Charcoal Ink)** | `#141210` (Matte Warm Black) | Menciptakan panggung gelap hangat agar sampul zine, art print, dan fotografi karya menonjol. |
+| **Canvas Utama (Charcoal Ink)** | `#141210` (Matte Warm Black) | Menciptakan panggung gelap agar sampul zine, art print, dan fotografi karya menonjol. |
 | **Permukaan Sekunder (Dark Card)** | `#1E1B18` / `#26221E` | Lapisan halus untuk panel detail, ringkasan arsip, dan kartu editorial. |
-| **Permukaan Cream Pill** | `#FFF3D6` (Warm Butter Cream) | Warna *floating header*, tombol CTA utama (*pill*), dan kontainer baca yang lembut di mata. |
-| **Teks Utama & Sekunder** | `#FFF3D6` & `#B8AFA0` | Kontras tinggi namun tidak menyilaukan pada latar `#141210`. |
+| **Permukaan Pure White Pill** | `#FFFFFF` (Clean White) | Warna *floating header*, tombol CTA utama (*pill*), dan kontainer aksi yang tajam dan bersih. |
+| **Teks Utama & Sekunder** | `#FFFFFF` & `#B0B0B0` | Kontras tinggi bersih pada latar `#141210` dan `#D6241C`. |
 | **Aksen Primer** | `#EA3B2A` (Fiery Red) | Energi utama brand pada kanvas gelap: hover judul kartu, outline thumbnail aktif, aksen *hand-script*, dan badge keranjang. |
 | **Footer Api Merah** | `#D6241C` (Flame Crimson) | Blok footer penuh serta lapisan utama siluet api merah (dengan layer kedalaman `#8C130E` & inti `#F24924`). |
 | **Aksen Arsip Sekunder** | `#6B93D6` (Soft Archival Blue) | Penanda *Penahitam Archive* / *Out of Print* agar tetap terbaca jelas di atas kanvas gelap. |
@@ -34,7 +34,7 @@ Menggabungkan arah editorial independen dari brief Circle P dengan pendekatan vi
 1. **3D Curved Card Cylinder → Scroll Unroll + Draggable Showcase (Velto Hero):** Bagian hero menampilkan 12 kartu fotografi Circle P yang dibentuk melengkung mengikuti silinder 3D melalui teknik *11-slice vertical projection* (`perspective: 1700px; preserve-3d`), berputar otomatis perlahan, miring halus mengikuti kursor, dan dapat diputar langsung dengan *drag* mouse/sentuhan. Saat di-*scroll*, silinder meluncur ke bawah dan meluruskan lengkungannya menjadi baris kartu datar di tepi bawah layar.
 2. **Staggered Blur-Reveal + Cursor-Reactive 3D Extruded Headline & Rolling CTA:** Bersamaan dengan turunnya silinder saat di-*scroll*, judul **`CIRCLE P`** (`Anton`), subjudul, dan tombol CTA muncul bertahap (*opacity + translateY + unblur*). Judul besar `CIRCLE P` miring dalam ruang 3D mengikuti posisi kursor dengan proyeksi *14-layer crimson text-shadow extrusion*, dipadukan tombol CTA bersapuan isi merah kiri-ke-kanan + teks menggulung vertikal (`btn-velto-sweep`).
 3. **Corner Emblem Glide & Dual Marquee Banner:** Di bawah *sticky hero*, emblem medali **Circle P** beroda api merah (`hero-corner-mover`) meluncur dari kanan ke kiri menyusuri batas atas pita *dual marquee* saat halaman digulir.
-4. **Natural-Scroll Floating Pill Header & Opacity Hover:** Header berbentuk *pill* mengambang berwarna *cream* bergulir natural 1:1 mengikuti dokumen, dilengkapi dropdown mata uang (`IDR`, `USD`, `EUR`, `SGD`, `JPY`), overlay pencarian melintang penuh (`#search`), dan lencana merah melingkar pada ikon *Bag*.
+4. **Natural-Scroll Floating Pill Header & Opacity Hover:** Header berbentuk *pill* mengambang berwarna putih bersih bergulir natural 1:1 mengikuti dokumen, dilengkapi dropdown mata uang (`IDR`, `USD`, `EUR`, `SGD`, `JPY`), overlay pencarian melintang penuh (`#search`), dan lencana merah melingkar pada ikon *Bag*.
 5. **Card Dual-Layer Hover Swap & 8:4 Detail Slider:** Kartu *Shop* & *Publishing* melakukan *cross-fade* ke foto *inside spread* + mengubah warna judul ke `#EA3B2A` saat *hover*, sementara halaman detail memakai 3 thumbnail vertikal kiri (atau *pagination dots* di mobile), akordeon `max-height`, serta alur 2-tahap keranjang (`✓ ADDED TO BAG` drawer → `#cart`).
 
 ---
