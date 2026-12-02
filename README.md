@@ -28,19 +28,3 @@ Prototipe UI interaktif dan cetak biru arsitektur web (**WordPress + WooCommerce
         └── generated/                   # 16 aset foto editorial & dokumentasi proyek
 ```
 
-## Menjalankan Secara Lokal
-
-Buka langsung [`prototype/index.html`](./prototype/index.html) di browser, atau jalankan server statis lokal:
-
-```bash
-python -m http.server 8765 --directory prototype
-```
-
-Lalu buka `http://localhost:8765/`.
-
-## Publikasi Live Preview via GitHub Pages
-
-1. Push repository ini ke GitHub (`main` branch).
-2. Buka **Settings → Pages** di repository GitHub Anda.
-3. Pada **Source**, pilih **Deploy from a branch**, pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. URL GitHub Pages akan otomatis mengarah ke prototipe interaktif melalui [`index.html`](./index.html).
