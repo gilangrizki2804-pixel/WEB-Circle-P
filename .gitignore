@@ -1,0 +1,13 @@
+# Client brief & unused raw root assets (excluded for public repo)
+*.docx
+*.jfif
+/475873414_*.jpg
+
+# OS / Editor / Logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/

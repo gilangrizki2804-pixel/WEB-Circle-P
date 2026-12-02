@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circle P — Independent Publishing, Art &amp; Creative Platform</title>
+  <meta name="description" content="Rumah digital Circle P: independent publishing, art & design, creative products, projects, and cultural exchange rooted in Penahitam since 2012." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Georama:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Detached Floating Warm-Cream Pill Header (Natural document scroll like reference) -->
+  <div class="header-float-wrap">
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner">
+        <a href="#home" class="brand-mark" data-nav="home" aria-label="Circle P Home">
+          <img src="assets/circle-p-logo-dark.png" alt="" class="brand-mark__emblem" width="40" height="40" />
+          <span class="brand-mark__text">
+            <span class="brand-mark__name">CIRCLE P</span>
+            <span class="brand-mark__sub">Est. Penahitam 2012</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Navigasi Utama">
+          <a href="#home" class="nav-link" data-nav="home">Home</a>
+          <a href="#shop" class="nav-link" data-nav="shop">Shop</a>
+          <a href="#publishing" class="nav-link" data-nav="publishing">Publishing</a>
+          <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#community" class="nav-link" data-nav="community">Community</a>
+          <a href="#about" class="nav-link" data-nav="about">About</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- Currency Selector Dropdown (Mirrors Breaver USD v menu) -->
+          <div class="currency-wrap">
+            <button type="button" class="currency-btn" id="currency-toggle-btn" aria-expanded="false" aria-haspopup="listbox">
+              <span id="currency-label">IDR</span>
+              <svg viewBox="0 0 12 8" width="10" height="7" fill="none" aria-hidden="true">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="currency-menu" id="currency-menu" role="listbox" aria-label="Pilih mata uang">
+              <button type="button" class="currency-option is-active" data-set-currency="IDR">IDR — Rupiah</button>
+              <button type="button" class="currency-option" data-set-currency="USD">USD — US Dollar</button>
+              <button type="button" class="currency-option" data-set-currency="EUR">EUR — Euro</button>
+              <button type="button" class="currency-option" data-set-currency="SGD">SGD — Singapore</button>
+              <button type="button" class="currency-option" data-set-currency="JPY">JPY — Yen</button>
+            </div>
+          </div>
+
+          <!-- Search Overlay Trigger -->
+          <button type="button" class="pill-icon-btn" id="open-search-btn" aria-label="Buka pencarian">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+              <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.75" />
+              <path d="M13 13L17.5 17.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <!-- Bag Link with Floating Orange Count Badge -->
+          <a href="#cart" class="pill-bag-btn" id="header-cart-link" data-nav="cart" aria-label="Buka halaman kantong belanja">
+            <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true">
+              <path d="M4.5 7H15.5L16.5 17H3.5L4.5 7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              <path d="M7 7V5.5C7 3.84 8.34 2.5 10 2.5C11.66 2.5 13 3.84 13 5.5V7" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+            <span class="pill-bag-badge" id="cart-count" hidden>0</span>
+          </a>
+
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Buka menu navigasi">
+            <svg viewBox="0 0 20 20" width="19" height="19" fill="none" aria-hidden="true">
+              <path d="M3 6H17M3 10H17M3 14H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Full-Width Rectangular Cream Search Bar Overlay (Matches Breaver Search Bar) -->
+    <div class="header-search-overlay" id="header-search-overlay" role="search" aria-label="Pencarian katalog dan arsip">
+      <form class="header-search-overlay__inner" id="header-search-form">
+        <div class="header-search-pill">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.75" />
+            <path d="M13 13L17.5 17.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+          <input type="search" id="header-search-input" placeholder="Cari publikasi, Penahitam, art print, pameran... (tekan Enter)" autocomplete="off" />
+        </div>
+        <button type="button" class="search-overlay-close" id="close-search-btn" aria-label="Tutup pencarian">✕</button>
+      </form>
+    </div>
+
+    <!-- Mobile Navigation Dropdown Card -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+      <div class="mobile-nav-list">
+        <a href="#home" class="mobile-nav-link" data-nav="home"><span>00</span> Home</a>
+        <a href="#shop" class="mobile-nav-link" data-nav="shop"><span>01</span> Shop</a>
+        <a href="#publishing" class="mobile-nav-link" data-nav="publishing"><span>02</span> Publishing</a>
+        <a href="#projects" class="mobile-nav-link" data-nav="projects"><span>03</span> Projects</a>
+        <a href="#community" class="mobile-nav-link" data-nav="community"><span>04</span> Community</a>
+        <a href="#about" class="mobile-nav-link" data-nav="about"><span>05</span> About</a>
+        <a href="#contact" class="mobile-nav-link" data-nav="contact"><span>06</span> Contact</a>
+        <a href="#cart" class="mobile-nav-link" data-nav="cart"><span>07</span> Bag / Cart</a>
+      </div>
+      <div class="mobile-nav-meta">
+        <span class="mono-label">Kontak Resmi</span>
+        <a href="mailto:cygnuslab.arts@gmail.com">cygnuslab.arts@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Dynamic Content -->
+  <main id="app-main" tabindex="-1"></main>
+
+  <!-- Signature Full-Bleed Red Flames Transition (Scrolls 1:1 into Footer) -->
+  <div class="footer-bleed-wrap" aria-hidden="true">
+    <svg class="footer-bleed-svg" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <filter id="flame-ink-rough" x="-5%" y="-10%" width="110%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.032 0.055" numOctaves="3" seed="2012" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+
+      <!-- Solid anchor base to guarantee seamless bleed into #D6241C footer -->
+      <rect x="-30" y="356" width="1500" height="32" fill="#D6241C"/>
+
+      <g filter="url(#flame-ink-rough)">
+        <!-- Deep Crimson Shadow Plume -->
+        <path class="flame-layer flame-layer--back" d="M-30.0,405.0 L-30.0,349.1 L-8.0,352.6 L14.0,363.7 L36.0,356.7 L58.0,346.1 L80.0,362.1 L102.0,338.8 L124.0,353.4 L146.0,361.3 L168.0,361.8 L190.0,345.7 L212.0,347.1 L234.0,346.5 L256.0,336.8 L278.0,360.4 L300.0,354.0 L322.0,340.9 L344.0,348.6 L366.0,351.0 L388.0,327.0 L410.0,348.8 L432.0,344.2 L454.0,355.5 L459.1,358.0 L476.7,348.2 L483.2,339.7 L509.6,331.6 L520.5,323.8 L515.7,316.2 L499.4,308.8 L501.6,301.4 L467.8,294.2 L478.2,287.1 L469.4,280.0 L485.3,273.0 L480.7,266.1 L504.1,259.2 L500.3,252.4 L520.7,245.7 L527.2,238.9 L525.8,232.3 L522.5,225.6 L541.9,219.0 L547.6,212.5 L555.5,205.9 L553.0,199.4 L555.6,192.9 L582.1,186.5 L575.6,180.1 L588.2,173.7 L600.0,167.3 L629.9,161.0 L636.0,154.7 L650.4,148.4 L669.2,142.1 L677.8,135.8 L685.9,129.6 L700.5,123.4 L712.3,117.2 L729.8,111.0 L741.7,104.8 L761.1,98.7 L784.4,92.5 L793.9,86.4 L816.3,80.3 L818.7,74.2 L843.5,68.1 L862.3,62.1 L876.1,56.0 L892.8,50.0 L905.7,44.0 L921.9,38.0 L941.8,32.0 L977.2,26.0 L977.1,26.0 L969.4,32.0 L974.9,38.0 L968.4,44.0 L970.0,50.0 L964.7,56.0 L959.3,62.1 L968.6,68.1 L968.9,74.2 L955.7,80.3 L962.3,86.4 L963.5,92.5 L948.7,98.7 L942.0,104.8 L943.2,111.0 L939.2,117.2 L935.7,123.4 L945.3,129.6 L957.7,135.8 L958.9,142.1 L960.0,148.4 L966.5,154.7 L952.3,161.0 L950.7,167.3 L938.8,173.7 L929.7,180.1 L931.1,186.5 L911.6,192.9 L906.6,199.4 L917.1,205.9 L946.4,212.5 L942.4,219.0 L950.8,225.6 L957.4,232.3 L945.3,238.9 L928.9,245.7 L918.7,252.4 L902.0,259.2 L889.0,266.1 L900.2,273.0 L908.4,280.0 L892.5,287.1 L901.1,294.2 L892.9,301.4 L898.8,308.8 L898.3,316.2 L910.7,323.8 L931.4,331.6 L950.3,339.7 L950.2,348.2 L994.6,358.0 L975.0,360.5 L997.0,340.9 L1019.0,359.2 L1041.0,333.8 L1063.0,358.9 L1085.0,352.9 L1107.0,360.4 L1129.0,349.7 L1151.0,318.4 L1173.0,337.1 L1195.0,322.5 L1217.0,339.3 L1239.0,318.4 L1261.0,337.4 L1283.0,335.6 L1305.0,362.6 L1327.0,343.7 L1349.0,354.6 L1371.0,355.9 L1393.0,345.5 L1415.0,344.1 L1437.0,352.7 L1459.0,354.4 L1470.0,405.0 Z" fill="#8E120D" transform="translate(-14,-8) scale(1.015,1.02)" opacity="0.9"/>
+        <!-- Main Fiery Red Plume Bleeding Directly into #D6241C Footer -->
+        <path class="flame-layer flame-layer--main" d="M-30.0,405.0 L-30.0,347.7 L-8.0,361.7 L14.0,361.1 L36.0,354.2 L58.0,355.4 L80.0,361.2 L102.0,334.9 L124.0,351.9 L146.0,355.8 L168.0,339.3 L190.0,351.1 L212.0,330.9 L234.0,339.2 L256.0,336.3 L278.0,363.0 L300.0,354.4 L322.0,357.4 L344.0,348.1 L366.0,310.4 L388.0,317.2 L410.0,330.0 L432.0,344.4 L454.0,356.3 L436.2,358.0 L458.0,348.2 L488.9,339.7 L507.0,331.6 L500.2,323.8 L520.6,316.2 L499.4,308.8 L495.2,301.4 L481.8,294.2 L470.0,287.1 L477.3,280.0 L487.4,273.0 L478.7,266.1 L502.4,259.2 L506.3,252.4 L524.5,245.7 L520.7,238.9 L522.0,232.3 L526.1,225.6 L536.3,219.0 L549.5,212.5 L548.0,205.9 L567.4,199.4 L571.3,192.9 L568.5,186.5 L578.9,180.1 L586.6,173.7 L609.5,167.3 L627.3,161.0 L634.1,154.7 L647.8,148.4 L651.7,142.1 L680.5,135.8 L679.6,129.6 L702.9,123.4 L721.6,117.2 L726.8,111.0 L741.7,104.8 L763.7,98.7 L781.8,92.5 L800.9,86.4 L813.9,80.3 L824.4,74.2 L849.3,68.1 L862.0,62.1 L880.7,56.0 L891.5,50.0 L902.8,44.0 L930.3,38.0 L949.4,32.0 L975.4,26.0 L964.7,26.0 L970.2,32.0 L968.2,38.0 L970.9,44.0 L979.2,50.0 L966.0,56.0 L960.4,62.1 L974.0,68.1 L965.2,74.2 L950.6,80.3 L963.4,86.4 L944.0,92.5 L961.9,98.7 L952.7,104.8 L947.1,111.0 L940.5,117.2 L930.1,123.4 L959.5,129.6 L961.7,135.8 L962.0,142.1 L966.5,148.4 L967.9,154.7 L946.1,161.0 L941.5,167.3 L922.6,173.7 L920.2,180.1 L917.5,186.5 L910.3,192.9 L920.2,199.4 L941.6,205.9 L946.6,212.5 L946.0,219.0 L943.6,225.6 L949.2,232.3 L939.9,238.9 L934.9,245.7 L929.9,252.4 L911.0,259.2 L889.5,266.1 L896.1,273.0 L908.4,280.0 L890.1,287.1 L889.7,294.2 L898.3,301.4 L884.4,308.8 L909.2,316.2 L911.2,323.8 L911.4,331.6 L943.3,339.7 L945.1,348.2 L980.2,358.0 L975.0,346.0 L997.0,357.2 L1019.0,347.4 L1041.0,344.6 L1063.0,349.5 L1085.0,342.0 L1107.0,324.8 L1129.0,325.9 L1151.0,332.5 L1173.0,343.8 L1195.0,356.7 L1217.0,340.3 L1239.0,348.8 L1261.0,326.4 L1283.0,320.0 L1305.0,350.3 L1327.0,313.0 L1349.0,350.7 L1371.0,354.6 L1393.0,362.3 L1415.0,355.5 L1437.0,361.6 L1459.0,353.8 L1470.0,405.0 Z" fill="#D6241C"/>
+        <!-- Upper Sweeping Bright Scarlet-Ember Plume -->
+        <path class="flame-layer flame-layer--upper" d="M511.8,272.0 L521.0,264.5 L537.9,257.5 L545.2,250.8 L533.4,244.2 L558.9,237.7 L552.4,231.3 L568.1,225.0 L575.0,218.7 L579.6,212.5 L594.6,206.3 L607.4,200.1 L602.5,194.0 L620.3,187.9 L632.0,181.8 L654.2,175.7 L659.7,169.7 L668.9,163.7 L679.9,157.8 L695.2,151.8 L712.5,145.9 L718.5,139.9 L739.8,134.0 L749.3,128.2 L753.6,122.3 L767.2,116.4 L778.7,110.6 L800.9,104.8 L818.9,98.9 L828.7,93.1 L843.1,87.3 L850.2,81.6 L874.9,75.8 L877.9,70.0 L898.0,64.3 L914.5,58.5 L921.3,52.8 L934.8,47.1 L953.3,41.4 L969.5,35.7 L989.6,30.0 L989.5,30.0 L979.3,35.7 L993.3,41.4 L986.4,47.1 L981.9,52.8 L976.4,58.5 L967.8,64.3 L981.0,70.0 L974.4,75.8 L968.0,81.6 L967.3,87.3 L966.9,93.1 L951.3,98.9 L951.4,104.8 L942.0,110.6 L946.3,116.4 L941.6,122.3 L932.9,128.2 L937.6,134.0 L939.3,139.9 L928.7,145.9 L929.9,151.8 L930.0,157.8 L935.9,163.7 L927.6,169.7 L920.4,175.7 L910.5,181.8 L887.0,187.9 L859.8,194.0 L857.8,200.1 L860.2,206.3 L836.7,212.5 L827.8,218.7 L826.1,225.0 L805.1,231.3 L816.5,237.7 L808.4,244.2 L780.6,250.8 L779.6,257.5 L753.0,264.5 L755.1,272.0 L755.1,244.4 L738.9,243.6 L722.7,205.3 L706.5,243.7 L690.2,234.7 L674.0,238.3 L657.8,262.7 L641.6,245.8 L625.3,242.8 L609.1,240.3 L592.9,252.4 L576.7,224.2 L560.4,228.8 L544.2,219.2 L528.0,241.2 L511.8,256.0 Z" fill="#FF4B26" opacity="0.92"/>
+      </g>
+
+      <!-- Expressive Dry-Brush Charcoal & Hot Ember Hatching Strokes -->
+      <g class="flame-layer flame-layer--strokes" filter="url(#flame-ink-rough)">
+        <path d="M726.9,322.5 Q727.0,309.6 719.9,303.7 Q723.5,290.9 726.9,281.1 Q728.9,270.4 728.2,261.9 Q725.9,248.0 728.3,242.0 Q733.8,233.8 744.4,218.8" fill="none" stroke="#FF723B" stroke-width="3.1" stroke-linecap="round" opacity="0.7"/>
+      <path d="M687.6,244.0 Q689.8,238.3 692.4,236.1 Q701.0,230.2 704.9,220.5 Q711.1,218.8 712.8,211.0 Q714.7,212.4 710.9,207.5 Q717.4,204.3 720.7,196.3" fill="none" stroke="#FF723B" stroke-width="4.1" stroke-linecap="round" opacity="0.6"/>
+      <path d="M765.4,131.6 Q778.8,122.3 791.6,116.0 Q801.7,103.6 819.2,95.1 Q837.5,92.0 853.7,82.1 Q874.2,73.6 897.3,64.7 Q914.5,55.4 925.1,44.9" fill="none" stroke="#141210" stroke-width="2.8" stroke-linecap="round" opacity="0.6"/>
+      <path d="M662.8,193.3 Q679.0,188.6 691.1,176.7 Q701.2,172.0 708.8,164.2 Q719.8,157.0 732.1,147.9 Q738.3,142.6 751.9,131.1 Q765.2,125.2 782.5,122.0" fill="none" stroke="#141210" stroke-width="2.1" stroke-linecap="round" opacity="0.5"/>
+      <path d="M851.9,156.5 Q857.5,148.1 860.8,147.1 Q865.3,139.8 874.6,130.1 Q884.0,123.8 890.4,118.0 Q893.9,107.4 899.5,102.4 Q905.5,96.6 915.1,95.6" fill="none" stroke="#A3140E" stroke-width="2.3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M652.9,213.1 Q667.0,209.1 675.1,198.5 Q681.3,187.1 688.8,179.1 Q702.1,179.3 721.3,172.0 Q732.0,163.6 735.0,155.3 Q748.9,141.7 768.7,131.8" fill="none" stroke="#A3140E" stroke-width="2.3" stroke-linecap="round" opacity="0.5"/>
+      <path d="M766.7,274.0 Q768.6,265.8 770.0,260.6 Q768.9,252.7 770.3,242.8 Q778.4,232.7 782.0,226.1 Q782.4,220.6 788.9,215.6 Q792.4,207.1 792.2,194.6" fill="none" stroke="#A3140E" stroke-width="2.8" stroke-linecap="round" opacity="0.7"/>
+      <path d="M816.0,197.3 Q815.0,191.2 814.6,189.9 Q821.0,182.9 822.0,183.1 Q825.7,182.7 825.7,174.8 Q834.9,164.6 844.8,158.2 Q844.9,159.4 848.9,157.4" fill="none" stroke="#FF723B" stroke-width="4.1" stroke-linecap="round" opacity="0.7"/>
+      <path d="M744.0,212.5 Q747.3,203.1 745.5,201.6 Q743.8,194.8 749.8,195.4 Q757.6,188.3 761.0,177.4 Q768.6,173.8 777.7,168.7 Q778.9,166.1 780.6,168.0" fill="none" stroke="#FF5428" stroke-width="3.9" stroke-linecap="round" opacity="0.6"/>
+      <path d="M688.1,282.8 Q685.5,273.6 685.9,268.2 Q688.0,259.2 698.0,250.9 Q691.5,241.9 690.6,233.4 Q696.5,230.2 709.8,220.2 Q710.5,214.4 718.4,210.3" fill="none" stroke="#FF723B" stroke-width="4.0" stroke-linecap="round" opacity="0.6"/>
+      <path d="M832.1,213.3 Q831.8,211.0 833.5,204.8 Q837.6,192.0 835.7,185.8 Q850.8,180.6 858.1,171.5 Q866.1,162.5 869.4,153.0 Q869.6,147.2 873.2,133.4" fill="none" stroke="#FF723B" stroke-width="2.7" stroke-linecap="round" opacity="0.8"/>
+      <path d="M850.3,109.6 Q866.0,104.4 880.2,97.5 Q885.1,93.9 889.3,85.2 Q903.3,72.4 915.0,61.4 Q928.4,53.0 939.4,52.4 Q948.9,45.0 961.3,40.4" fill="none" stroke="#141210" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+      <path d="M864.3,150.5 Q866.5,143.7 865.7,137.1 Q878.3,130.8 888.2,125.8 Q889.2,123.4 890.9,120.5 Q898.3,115.0 907.7,103.1 Q912.5,94.5 916.5,91.8" fill="none" stroke="#FF723B" stroke-width="2.8" stroke-linecap="round" opacity="0.6"/>
+      <path d="M747.3,318.9 Q742.2,311.8 736.3,309.5 Q733.5,301.9 730.2,299.5 Q729.9,294.3 729.4,287.7 Q728.3,279.6 734.2,270.5 Q730.3,260.3 732.5,257.3" fill="none" stroke="#A3140E" stroke-width="3.3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M678.8,222.5 Q680.2,212.5 688.6,202.7 Q698.1,202.3 701.3,194.8 Q711.1,181.9 720.8,171.8 Q725.7,164.3 733.5,160.0 Q740.8,152.6 750.1,144.3" fill="none" stroke="#FF5428" stroke-width="3.1" stroke-linecap="round" opacity="0.5"/>
+      <path d="M648.3,215.3 Q651.3,208.6 660.0,203.9 Q660.1,199.0 665.2,196.3 Q672.6,187.0 687.6,179.2 Q696.0,179.1 699.1,174.8 Q708.5,170.3 719.6,160.9" fill="none" stroke="#141210" stroke-width="4.4" stroke-linecap="round" opacity="0.5"/>
+      <path d="M596.3,284.5 Q604.6,269.9 611.2,263.0 Q619.8,247.9 622.0,234.3 Q634.8,228.3 648.7,217.0 Q658.3,203.7 661.2,196.9 Q678.0,185.4 696.0,174.1" fill="none" stroke="#E63022" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+      <path d="M707.5,308.3 Q712.1,301.9 710.8,302.8 Q706.7,300.5 708.6,292.9 Q707.0,288.1 702.3,279.9 Q701.6,271.3 707.0,267.0 Q709.5,257.7 708.6,252.2" fill="none" stroke="#E63022" stroke-width="3.3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M699.6,240.2 Q700.3,230.4 706.9,222.3 Q710.7,217.2 716.4,207.6 Q727.6,193.6 737.7,187.4 Q743.2,179.4 755.6,164.2 Q771.8,158.1 780.9,150.8" fill="none" stroke="#FF5428" stroke-width="3.7" stroke-linecap="round" opacity="0.5"/>
+      <path d="M876.5,112.7 Q888.2,103.3 894.8,100.3 Q900.8,92.9 911.7,83.0 Q918.6,83.1 919.5,75.8 Q925.8,70.1 933.6,58.9 Q947.3,49.1 959.2,42.2" fill="none" stroke="#141210" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+      <path d="M858.9,130.6 Q866.7,126.6 879.9,116.9 Q886.6,104.0 897.7,98.3 Q903.7,89.0 908.3,82.6 Q919.5,76.9 924.8,72.4 Q939.4,66.1 946.6,56.3" fill="none" stroke="#FF5428" stroke-width="3.9" stroke-linecap="round" opacity="0.8"/>
+      <path d="M688.8,199.7 Q700.7,190.8 710.8,185.1 Q717.0,172.7 726.8,163.8 Q734.3,155.5 749.7,151.9 Q763.6,147.7 771.1,135.9 Q779.7,131.1 790.3,129.8" fill="none" stroke="#FF5428" stroke-width="2.9" stroke-linecap="round" opacity="0.6"/>
+      <path d="M618.5,205.3 Q626.4,196.9 635.5,188.2 Q651.6,182.9 661.0,169.9 Q676.2,160.7 696.2,145.1 Q714.2,138.9 732.1,125.0 Q749.5,121.7 766.8,113.9" fill="none" stroke="#141210" stroke-width="3.6" stroke-linecap="round" opacity="0.8"/>
+      <path d="M669.6,250.4 Q673.7,244.5 685.0,238.7 Q691.8,231.6 697.1,217.5 Q707.4,210.8 713.7,199.6 Q716.9,191.1 725.5,189.1 Q732.8,180.6 735.9,172.7" fill="none" stroke="#FF723B" stroke-width="2.7" stroke-linecap="round" opacity="0.8"/>
+      <path d="M689.2,277.2 Q687.5,272.4 685.0,264.9 Q691.1,257.0 695.1,251.8 Q700.3,245.2 699.1,237.2 Q697.7,226.2 704.2,218.9 Q710.6,213.7 710.3,212.2" fill="none" stroke="#A3140E" stroke-width="2.9" stroke-linecap="round" opacity="0.9"/>
+      <path d="M831.2,135.4 Q833.8,131.4 843.8,120.0 Q850.8,111.5 856.8,108.2 Q861.7,108.5 862.3,103.0 Q867.2,95.0 875.0,86.8 Q887.7,88.7 895.9,85.8" fill="none" stroke="#141210" stroke-width="4.0" stroke-linecap="round" opacity="0.6"/>
+      <path d="M718.4,246.5 Q716.1,240.5 713.9,239.3 Q724.1,233.3 727.9,224.0 Q728.0,218.2 731.4,217.0 Q731.5,215.3 731.9,210.9 Q740.4,203.1 741.1,199.6" fill="none" stroke="#A3140E" stroke-width="2.9" stroke-linecap="round" opacity="0.5"/>
+      <path d="M864.5,122.1 Q868.4,120.2 871.0,115.1 Q873.6,109.4 881.7,103.3 Q888.7,92.8 894.8,89.8 Q898.8,87.1 908.7,85.8 Q910.4,77.8 914.9,69.2" fill="none" stroke="#A3140E" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M829.1,218.5 Q839.5,205.4 845.8,198.4 Q846.1,187.1 851.6,180.3 Q856.1,171.6 860.1,155.1 Q873.8,151.3 883.0,140.3 Q894.8,128.5 902.0,114.8" fill="none" stroke="#FF723B" stroke-width="4.1" stroke-linecap="round" opacity="0.9"/>
+      <path d="M784.7,113.2 Q795.4,105.9 803.0,105.1 Q808.8,99.0 809.3,99.4 Q820.4,91.7 834.8,81.2 Q842.6,83.3 850.9,81.5 Q860.5,72.2 874.2,64.5" fill="none" stroke="#FF723B" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+      <path d="M687.3,167.5 Q691.8,161.1 701.4,153.4 Q713.9,142.3 728.6,137.6 Q740.8,132.6 747.6,126.9 Q768.8,120.1 788.0,112.3 Q800.1,105.9 816.3,95.4" fill="none" stroke="#E63022" stroke-width="4.8" stroke-linecap="round" opacity="0.8"/>
+      <path d="M574.4,232.7 Q583.1,224.4 591.6,221.1 Q595.9,216.6 598.5,207.3 Q601.8,203.7 609.1,196.1 Q620.6,194.6 632.9,186.8 Q640.2,179.9 646.7,180.6" fill="none" stroke="#E63022" stroke-width="3.7" stroke-linecap="round" opacity="0.7"/>
+      <path d="M867.8,113.6 Q877.6,100.3 888.6,91.2 Q901.0,84.8 914.7,80.2 Q915.3,72.9 921.8,70.6 Q933.4,64.0 951.1,55.5 Q959.7,46.9 967.2,39.3" fill="none" stroke="#141210" stroke-width="4.8" stroke-linecap="round" opacity="0.5"/>
+      <path d="M547.6,313.3 Q551.5,305.4 551.9,291.1 Q558.6,283.9 557.4,277.6 Q558.3,274.3 565.5,263.2 Q575.6,254.2 577.6,247.1 Q581.0,241.1 584.7,230.1" fill="none" stroke="#141210" stroke-width="2.3" stroke-linecap="round" opacity="0.6"/>
+      <path d="M834.9,271.4 Q830.9,263.7 831.3,250.0 Q834.8,236.8 830.8,230.4 Q838.6,214.7 839.8,206.4 Q842.7,199.4 849.4,192.0 Q853.4,181.7 862.0,171.6" fill="none" stroke="#FF5428" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+      <path d="M778.0,172.7 Q787.8,170.2 790.6,162.2 Q802.8,151.4 815.0,143.6 Q826.2,133.3 832.2,126.4 Q846.0,118.4 862.5,107.3 Q868.4,94.9 880.0,88.6" fill="none" stroke="#FF723B" stroke-width="2.8" stroke-linecap="round" opacity="0.9"/>
+      <path d="M664.6,278.9 Q664.0,270.3 668.6,260.2 Q671.5,255.1 679.8,242.7 Q684.9,234.3 688.4,223.5 Q698.4,213.4 709.7,199.7 Q721.5,187.8 732.9,181.6" fill="none" stroke="#FF5428" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+      <path d="M666.3,189.6 Q672.6,182.0 686.6,175.8 Q695.8,165.8 707.7,156.4 Q720.7,146.7 733.7,144.4 Q742.8,133.2 758.6,122.3 Q772.9,113.2 794.8,108.0" fill="none" stroke="#FF5428" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M637.4,257.7 Q637.8,255.5 643.7,245.3 Q640.3,238.1 640.7,236.7 Q649.7,231.9 653.0,224.2 Q665.8,217.3 673.1,212.1 Q676.2,207.3 686.4,197.3" fill="none" stroke="#FF5428" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+      <path d="M750.0,142.6 Q761.5,135.3 771.1,131.8 Q782.5,127.5 789.3,119.2 Q794.8,113.0 800.3,109.0 Q811.1,97.7 825.1,94.1 Q836.2,91.9 846.1,85.0" fill="none" stroke="#FF723B" stroke-width="3.0" stroke-linecap="round" opacity="0.5"/>
+      <path d="M769.0,227.0 Q778.1,212.4 788.8,204.9 Q794.2,190.1 803.3,180.1 Q810.0,173.6 819.6,162.2 Q827.4,151.5 836.4,143.8 Q848.2,130.4 853.0,118.8" fill="none" stroke="#FF723B" stroke-width="2.3" stroke-linecap="round" opacity="0.6"/>
+      <path d="M743.5,306.2 Q741.9,293.9 738.4,283.4 Q739.8,271.7 734.3,255.4 Q737.4,250.9 743.5,243.7 Q754.3,233.9 759.0,223.8 Q760.5,212.4 767.0,201.2" fill="none" stroke="#A3140E" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M666.8,209.7 Q677.8,203.0 682.3,189.7 Q696.6,180.0 706.0,173.1 Q719.6,162.6 731.7,158.3 Q741.9,147.4 753.9,141.2 Q769.5,136.2 784.8,128.6" fill="none" stroke="#E63022" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M839.0,180.2 Q839.6,169.7 846.2,163.1 Q853.5,157.9 857.4,149.7 Q858.5,147.3 865.2,138.7 Q876.8,127.3 886.5,121.9 Q897.2,109.8 900.5,99.4" fill="none" stroke="#FF5428" stroke-width="2.3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M630.5,202.8 Q645.6,190.9 656.7,184.8 Q664.8,181.0 673.6,170.2 Q690.0,161.8 707.1,152.8 Q724.3,143.2 738.1,130.7 Q756.6,126.7 770.5,119.4" fill="none" stroke="#FF5428" stroke-width="3.1" stroke-linecap="round" opacity="0.6"/>
+      <path d="M763.8,197.3 Q759.9,192.5 763.4,190.2 Q763.3,185.0 767.6,174.3 Q775.2,169.1 786.0,170.9 Q784.3,166.4 785.9,164.6 Q792.6,154.7 800.5,152.5" fill="none" stroke="#FF5428" stroke-width="3.2" stroke-linecap="round" opacity="0.5"/>
+      <path d="M656.9,249.9 Q650.7,245.2 651.1,241.4 Q658.8,238.8 663.3,234.1 Q663.1,224.9 669.6,215.4 Q676.5,209.5 684.8,210.6 Q690.3,204.9 690.3,199.2" fill="none" stroke="#FF5428" stroke-width="2.3" stroke-linecap="round" opacity="0.6"/>
+      <path d="M853.6,141.6 Q855.4,136.2 863.5,128.9 Q869.7,121.0 875.1,120.7 Q880.7,108.7 882.3,104.1 Q883.3,96.9 885.3,96.6 Q893.8,88.7 898.6,85.0" fill="none" stroke="#E63022" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+      </g>
+
+      <!-- Flying Detached Ember Flecks & Sparks -->
+      <g filter="url(#flame-ink-rough)">
+        <path class="flame-spark flame-spark--1" d="M958.0,22.0 Q980.2,5.2 1000.0,-4.0 Q980.2,11.1 958.0,22.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--2" d="M998.0,42.0 Q1019.6,27.3 1032.0,20.0 Q1019.6,32.4 998.0,42.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--3" d="M885.0,18.0 Q898.2,7.0 911.0,0.0 Q898.2,13.6 885.0,18.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--1" d="M946.0,118.0 Q962.0,106.4 974.0,94.0 Q962.0,112.0 946.0,118.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--2" d="M918.0,165.0 Q934.2,150.6 942.0,143.0 Q934.2,161.5 918.0,165.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--3" d="M962.0,185.0 Q969.6,173.3 980.0,171.0 Q969.6,178.7 962.0,185.0 Z" fill="#FF6230"/>
+      <path class="flame-spark flame-spark--1" d="M845.0,48.0 Q856.9,38.4 867.0,32.0 Q856.9,48.4 845.0,48.0 Z" fill="#EA3B2A"/>
+      <path class="flame-spark flame-spark--2" d="M620.0,92.0 Q630.6,79.3 638.0,66.0 Q630.6,84.5 620.0,92.0 Z" fill="#EA3B2A"/>
+      <path class="flame-spark flame-spark--3" d="M528.0,168.0 Q535.5,152.8 540.0,146.0 Q535.5,163.1 528.0,168.0 Z" fill="#EA3B2A"/>
+      <path class="flame-spark flame-spark--1" d="M1042.0,72.0 Q1051.6,64.8 1064.0,58.0 Q1051.6,70.9 1042.0,72.0 Z" fill="#EA3B2A"/>
+      <path class="flame-spark flame-spark--2" d="M1012.0,138.0 Q1020.0,128.1 1028.0,127.0 Q1020.0,138.3 1012.0,138.0 Z" fill="#EA3B2A"/>
+      <path class="flame-spark flame-spark--3" d="M882.0,222.0 Q893.4,212.4 898.0,207.0 Q893.4,221.4 882.0,222.0 Z" fill="#EA3B2A"/>
+      </g>
+    </svg>
+
+    <!-- Official Circle P Logo Medallion Framed in the Heart of the Flames -->
+    <div class="footer-logo-medallion">
+      <img src="assets/circle-p-logo-cream.png" alt="Logo Circle P" width="94" height="94" />
+    </div>
+  </div>
+
+  <!-- Vivid Solid Flame-Orange Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <span class="footer-kicker">CIRCLE P · PLATFORM DIGITAL INDEPENDEN</span>
+          <p class="footer-manifesto">
+            Rumah digital untuk penerbitan independen, seni visual, produk kreatif, proyek kolaboratif, dan pertukaran komunitas—tumbuh dari perjalanan Penahitam sejak 2012.
+          </p>
+          <p class="footer-hand">dibuat untuk terus bergerak &amp; bertumbuh.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Jelajah</h3>
+          <ul class="footer-links">
+            <li><a href="#home" data-nav="home">Home</a></li>
+            <li><a href="#shop" data-nav="shop">Shop</a></li>
+            <li><a href="#publishing" data-nav="publishing">Publishing &amp; Archive</a></li>
+            <li><a href="#projects" data-nav="projects">Projects</a></li>
+            <li><a href="#community" data-nav="community">Community</a></li>
+            <li><a href="#about" data-nav="about">About &amp; Penahitam</a></li>
+            <li><a href="#contact" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Hubungi Kami</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:cygnuslab.arts@gmail.com">cygnuslab.arts@gmail.com</a></li>
+            <li><a href="#contact" data-nav="contact">Partnership &amp; Collaboration</a></li>
+            <li><a href="#community" data-nav="community">Open Call &amp; Exchange</a></li>
+            <li><a href="#cart" data-nav="cart">Keranjang &amp; Checkout</a></li>
+          </ul>
+          <div class="footer-badges">
+            <span class="footer-pill">Instagram</span>
+            <span class="footer-pill">WhatsApp Admin</span>
+            <span class="footer-pill">Penahitam 2012+</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Colophon</h3>
+          <p class="footer-colophon-text">
+            Interactive Prototype · Arsitektur WordPress + WooCommerce Custom Editorial Theme (Phase 1 Core).
+          </p>
+          <p class="footer-copy">© 2026 CIRCLE P · ALL RIGHTS RESERVED</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Right Slide-Over Added-to-Cart Confirmation Drawer (Matches Breaver .drawer.visible) -->
+  <div class="drawer-backdrop" id="cart-backdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div class="added-pill">
+        <span class="added-pill__check">✓</span>
+        <span id="cart-drawer-title">ADDED TO BAG</span>
+      </div>
+      <button type="button" class="close-btn" id="close-cart-btn" aria-label="Tutup panel">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cart-drawer-body"></div>
+  </aside>
+
+  <!-- Centered Dark Delete Confirmation Modal (Matches Breaver /cart remove modal) -->
+  <div class="modal-backdrop" id="confirm-remove-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-remove-title" hidden>
+    <div class="confirm-modal__panel">
+      <h2 id="confirm-remove-title" class="display-heading confirm-modal__title"></h2>
+      <div class="confirm-modal__actions">
+        <button type="button" class="btn btn--outline" id="confirm-remove-cancel">BATAL</button>
+        <button type="button" class="btn btn--cream" id="confirm-remove-delete">HAPUS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Journal Reader Modal -->
+  <div class="modal-backdrop" id="journal-modal" role="dialog" aria-modal="true" aria-labelledby="journal-modal-title" hidden>
+    <div class="journal-modal__panel" id="journal-modal-content"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
